@@ -7,12 +7,12 @@ import { useLanguage } from "@/contexts/language-context"
 import { LanguageToggle } from "@/components/language-toggle"
 
 const navItems = [
-  { key: "home", href: "#home" },
-  { key: "about", href: "#about" },
-  { key: "skills", href: "#skills" },
-  { key: "projects", href: "#projects" },
-  { key: "services", href: "#services" },
-  { key: "social", href: "#social" },
+  { key: "home", href: "/#home" },
+  { key: "about", href: "/#about" },
+  { key: "skills", href: "/#skills" },
+  { key: "projects", href: "/#projects" },
+  { key: "services", href: "/#services" },
+  { key: "social", href: "/#social" },
   { key: "resume", href: "/resume" },
 ]
 
@@ -34,8 +34,12 @@ export function Header() {
     )
 
     navItems.forEach(({ href }) => {
-      const element = document.querySelector(href)
-      if (element) observer.observe(element)
+      // Only observe hash-based navigation items (section links), not full page routes
+      if (href.startsWith('/#')) {
+        const hash = href.substring(1) // Remove the leading '/'
+        const element = document.querySelector(hash)
+        if (element) observer.observe(element)
+      }
     })
 
     return () => observer.disconnect()
@@ -48,23 +52,28 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <nav className="container flex h-16 items-center justify-between">
-        <a href="#home" className="text-lg font-semibold font-serif italic tracking-wide">
+        <a href="/#home" className="text-lg font-semibold font-serif italic tracking-wide">
           Eddie Espino
         </a>
 
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-6">
-          {navItems.map(({ key, href }) => (
-            <a
-              key={href}
-              href={href}
-              className={`text-sm transition-colors hover:text-primary ${
-                activeSection === href.slice(1) ? "text-primary font-medium" : "text-muted-foreground"
-              }`}
-            >
-              {t.nav[key as keyof typeof t.nav]}
-            </a>
-          ))}
+          {navItems.map(({ key, href }) => {
+            const isHashLink = href.startsWith('/#')
+            const isActive = isHashLink && activeSection === href.slice(2) // Remove '/#'
+
+            return (
+              <a
+                key={href}
+                href={href}
+                className={`text-sm transition-colors hover:text-primary ${
+                  isActive ? "text-primary font-medium" : "text-muted-foreground"
+                }`}
+              >
+                {t.nav[key as keyof typeof t.nav]}
+              </a>
+            )
+          })}
           <LanguageToggle />
         </div>
 
@@ -82,18 +91,23 @@ export function Header() {
       {mobileMenuOpen && (
         <div className="md:hidden border-b border-border/40 bg-background/95 backdrop-blur">
           <div className="container py-4 flex flex-col gap-4">
-            {navItems.map(({ key, href }) => (
-              <a
-                key={href}
-                href={href}
-                onClick={handleNavClick}
-                className={`text-base transition-colors hover:text-primary py-2 ${
-                  activeSection === href.slice(1) ? "text-primary font-medium" : "text-muted-foreground"
-                }`}
-              >
-                {t.nav[key as keyof typeof t.nav]}
-              </a>
-            ))}
+            {navItems.map(({ key, href }) => {
+              const isHashLink = href.startsWith('/#')
+              const isActive = isHashLink && activeSection === href.slice(2) // Remove '/#'
+
+              return (
+                <a
+                  key={href}
+                  href={href}
+                  onClick={handleNavClick}
+                  className={`text-base transition-colors hover:text-primary py-2 ${
+                    isActive ? "text-primary font-medium" : "text-muted-foreground"
+                  }`}
+                >
+                  {t.nav[key as keyof typeof t.nav]}
+                </a>
+              )
+            })}
             <div className="pt-2 border-t border-border/40">
               <LanguageToggle />
             </div>

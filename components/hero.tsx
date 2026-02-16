@@ -64,7 +64,7 @@ export function Hero() {
             </a>
           </Button>
           <Button size="lg" variant="outline" asChild>
-            <a href="#social">{t.hero.connectBtn}</a>
+            <a href="/#social">{t.hero.connectBtn}</a>
           </Button>
         </div>
       </motion.div>

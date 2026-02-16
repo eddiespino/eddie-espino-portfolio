@@ -8,12 +8,12 @@ export function Footer() {
   const { t } = useLanguage()
 
   const footerLinks = [
-    { label: t.nav.home, href: "#home" },
-    { label: t.nav.about, href: "#about" },
-    { label: t.nav.skills, href: "#skills" },
-    { label: t.nav.projects, href: "#projects" },
-    { label: t.nav.services, href: "#services" },
-    { label: t.nav.social, href: "#social" },
+    { label: t.nav.home, href: "/#home" },
+    { label: t.nav.about, href: "/#about" },
+    { label: t.nav.skills, href: "/#skills" },
+    { label: t.nav.projects, href: "/#projects" },
+    { label: t.nav.services, href: "/#services" },
+    { label: t.nav.social, href: "/#social" },
   ]
 
   return (
@@ -35,7 +35,7 @@ export function Footer() {
           <p className="text-sm text-muted-foreground">© 2025 Eddie Espino. {t.footer.rights}</p>
 
           <Button variant="ghost" size="icon" asChild className="rounded-full">
-            <a href="#home" aria-label={t.footer.backToTop}>
+            <a href="/#home" aria-label={t.footer.backToTop}>
               <ArrowUp className="h-4 w-4" />
             </a>
           </Button>

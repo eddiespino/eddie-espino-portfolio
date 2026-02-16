@@ -13,9 +13,9 @@ export const translations = {
     // Hero
     hero: {
       greeting: "Hola, soy",
-      subtitle: "Technical Project Manager - 5+ Años de Experiencia",
+      subtitle: "Technical Project Manager - 7+ Años de Experiencia",
       description:
-        "Technical Project Manager bilingüe (inglés/español) con más de 5 años de experiencia liderando entrega de ciclo completo y operaciones para plataformas críticas de alta disponibilidad. Expertise en video streaming, pagos digitales y sistemas de contenido generado por usuarios en entornos remotos.",
+        "Technical Project Manager bilingüe (inglés/español) con más de 7 años de experiencia liderando entrega de ciclo completo y operaciones para plataformas críticas de alta disponibilidad. Expertise en video streaming, pagos digitales y sistemas de contenido generado por usuarios en entornos remotos.",
       connectBtn: "Conectemos",
       projectsBtn: "Ver Proyectos",
     },
@@ -37,7 +37,7 @@ export const translations = {
     skills: {
       title: "Habilidades y Experiencia",
       subtitle:
-        "5+ años liderando plataformas de alta disponibilidad en video streaming, pagos digitales y sistemas UGC",
+        "7+ años liderando plataformas de alta disponibilidad en video streaming, pagos digitales y sistemas UGC",
       journey: {
         p1: "No seguí un camino académico tradicional, pero he construido mi carrera a través de experiencia práctica, curiosidad y aprendizaje continuo. Me considero una persona naturalmente analítica y proactiva--alguien que disfruta entendiendo cómo funcionan las cosas y encontrar soluciones prácticas.",
         p2: "Desde joven, me ha atraído la tecnología. A menudo desarmaba cosas para entender sus mecanismos, y en las computadoras exploraba cada menú, sección de ayuda y herramienta para aprender a usarlas mejor. Esa curiosidad eventualmente se convirtió en un impulso por construir, experimentar y mejorar experiencias de usuario.",
@@ -202,9 +202,9 @@ export const translations = {
     // Hero
     hero: {
       greeting: "Hi, I'm",
-      subtitle: "Technical Project Manager - 5+ Years Experience",
+      subtitle: "Technical Project Manager - 7+ Years Experience",
       description:
-        "Bilingual (English/Spanish) Technical Project Manager with 5+ years of experience leading full-lifecycle delivery and operations for mission-critical, high-availability platforms. Expertise in video streaming, digital payments, and user-generated content systems in fully remote environments.",
+        "Bilingual (English/Spanish) Technical Project Manager with 7+ years of experience leading full-lifecycle delivery and operations for mission-critical, high-availability platforms. Expertise in video streaming, digital payments, and user-generated content systems in fully remote environments.",
       connectBtn: "Let's Connect",
       projectsBtn: "View Projects",
     },
@@ -225,7 +225,7 @@ export const translations = {
     // Skills
     skills: {
       title: "Skills & Expertise",
-      subtitle: "5+ years leading high-availability platforms in video streaming, digital payments, and UGC systems",
+      subtitle: "7+ years leading high-availability platforms in video streaming, digital payments, and UGC systems",
       journey: {
         p1: "I didn't follow a traditional academic path, but I've built my career through hands-on experience, curiosity, and continuous learning. I consider myself a naturally analytical and proactive person--someone who enjoys understanding how things work and finding practical solutions.",
         p2: "Since I was young, I've been drawn to technology. I often took things apart to understand their mechanisms, and on computers I explored every menu, help section, and tool to learn how to use them better. That curiosity eventually turned into a drive to build, experiment, and improve user experiences.",
