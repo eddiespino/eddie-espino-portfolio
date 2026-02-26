@@ -65,6 +65,28 @@ export function Services() {
               {t.services.cta.button}
             </a>
           </Button>
+
+          <p className="text-sm text-muted-foreground">
+            {t.services.cta.softCtaPrefix}{" "}
+            <a
+              href="https://www.linkedin.com/in/eddiespino/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary underline-offset-4 hover:underline"
+            >
+              LinkedIn
+            </a>{" "}
+            {t.services.cta.softCtaOr}{" "}
+            <a
+              href="https://t.me/eddiespino"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary underline-offset-4 hover:underline"
+            >
+              Telegram
+            </a>
+            .
+          </p>
         </div>
       </div>
     </section>

@@ -13,83 +13,71 @@ export const translations = {
     // Hero
     hero: {
       greeting: "Hola, soy",
-      subtitle: "Technical Project Manager - 7+ Años de Experiencia",
+      subtitle:
+        "Cuando el equipo de desarrollo se fue, mantuve la plataforma funcionando para miles de usuarios — aprendiendo solo cómo hacerlo.",
       description:
-        "Technical Project Manager bilingüe (inglés/español) con más de 7 años de experiencia liderando entrega de ciclo completo y operaciones para plataformas críticas de alta disponibilidad. Expertise en video streaming, pagos digitales y sistemas de contenido generado por usuarios en entornos remotos.",
+        "Technical Project Manager y Co-Fundador. Construyo, rescato y escalo plataformas — desde infraestructura de video streaming hasta herramientas de software open-source. 5+ años convirtiendo el caos en sistemas que funcionan.",
       connectBtn: "Conectemos",
       projectsBtn: "Ver Proyectos",
     },
     // About
     about: {
-      title: "Acerca de Mí",
-      gallery: {
-        title: "Comunidad y Eventos",
-      },
+      title: "Mi Historia",
+      now: "En este momento: Liderando operaciones de plataforma en Mantequilla-Soft, creando herramientas open-source y explorando nuevas oportunidades remotas.",
       interview: {
         title: "Entrevista Destacada - Febrero 2023",
+        context:
+          "En esta entrevista comparto la historia de cómo pasé de ser creador de contenido a gestionar la infraestructura de una plataforma global de video.",
       },
-      p1: "Technical Project Manager / Operations Lead en 3Speak. Lideré la entrega y operaciones para una plataforma de video streaming de alta disponibilidad distribuida globalmente. Logré una mejora del 20% en estabilidad y escalabilidad de la plataforma. Coordiné flujos de trabajo de release e incident response asegurando tiempo de inactividad mínimo.",
-      p2: "Project Manager / Technical Coordinator en Mantequilla Soft. Gestiono proyectos de software en entornos de producto early-stage de rápido movimiento. Planeo y ejecuto proyectos desde definición de requerimientos hasta entrega, cumpliendo consistentemente objetivos de alcance, timeline y prioridad.",
-      p3: "Fundador y Project Lead de Aliento. Fundé y lideré una iniciativa comunitaria de educación y onboarding. Diseñé e implementé procesos de onboarding, flujos de trabajo internos y sistemas de incentivos.",
-      p4: "Community & Program Coordinator en Hive Creators. Apoyé programas enfocados en adopción de plataforma, crecimiento del ecosistema y empoderamiento de creadores. Serví como enlace entre creadores, equipos de desarrollo de plataforma y líderes de comunidad.",
+      chapters: {
+        c1: {
+          label: "Empecé con Curiosidad",
+          text: "Entré al mundo de Web3 en 2018 como creador de contenido en Steemit (ahora Hive), cubriendo videojuegos, música y tecnología. No empecé como ingeniero — empecé como alguien que quería crear y entender cómo funcionan las cosas.",
+        },
+        c2: {
+          label: "Construí una Comunidad desde Cero",
+          text: "Fundé Aliento, una iniciativa de educación y onboarding para creadores hispanohablantes en América Latina. Diseñé flujos de trabajo, sistemas de incentivos y serví de puente entre creadores y equipos de plataforma. También trabajé de cerca con líderes del ecosistema, donde ayudé a exponer un esquema de fraude coordinado.",
+        },
+        c3: {
+          label: "Mantuve Todo Funcionando — Solo",
+          text: "Cuando todo el equipo de desarrollo de 3Speak se fue, mantuve la plataforma yo solo durante 18 meses. Me enseñé MongoDB, administración de servidores Linux, SSL, configuración de CDN, Nginx y Cloudflare. Reduje los costos de infraestructura entre un 66-72% mientras mejoraba la estabilidad. Este es el momento que definió mi carrera.",
+        },
+        c4: {
+          label: "De Rescate en Solitario a Startup",
+          text: "Co-fundé Mantequilla-Soft, una empresa de software de código abierto. Ahora lidero un equipo de 7 desarrolladores en más de 55 repositorios, transicionando del ecosistema Hive hacia clientes externos.",
+        },
+      },
     },
     // Skills
     skills: {
       title: "Habilidades y Experiencia",
-      subtitle:
-        "7+ años liderando plataformas de alta disponibilidad en video streaming, pagos digitales y sistemas UGC",
-      journey: {
-        p1: "No seguí un camino académico tradicional, pero he construido mi carrera a través de experiencia práctica, curiosidad y aprendizaje continuo. Me considero una persona naturalmente analítica y proactiva--alguien que disfruta entendiendo cómo funcionan las cosas y encontrar soluciones prácticas.",
-        p2: "Desde joven, me ha atraído la tecnología. A menudo desarmaba cosas para entender sus mecanismos, y en las computadoras exploraba cada menú, sección de ayuda y herramienta para aprender a usarlas mejor. Esa curiosidad eventualmente se convirtió en un impulso por construir, experimentar y mejorar experiencias de usuario.",
-        p3: "Asistí a la universidad por un periodo y tomé varias clases, pero me di cuenta de que aprendía mejor a través de la práctica directa. Desde entonces, comencé a crear mis propios proyectos, investigar, escribir, probar ideas y colaborar con otros. Con el tiempo, esto me llevó a desarrollar una combinación de habilidades creativas y técnicas que continúo refinando.",
-        p4: "Hoy me enfoco en aprender nuevas tecnologías, especialmente herramientas de IA y prácticas de desarrollo modernas, mientras me mantengo adaptable en una industria que evoluciona rápidamente. Mi objetivo es seguir mejorando, contribuir a proyectos de alta calidad y abordar cada desafío con una mentalidad de resolución de problemas.",
-      },
-      categories: {
-        pm: {
-          title: "Project & Product Management",
-          skills: [
-            "Metodologías Agile",
-            "Gestión de Alcance",
-            "Gestión de Riesgos y Dependencias",
-            "Coordinación de Releases",
-            "Priorización y Ejecución",
-            "Planificación de Roadmap",
-          ],
+      subtitle: "No solo habilidades — pruebas concretas de lo que he logrado.",
+      groups: [
+        {
+          area: "Rescate y Operaciones de Plataforma",
+          proof: "Mantuve 3Speak funcionando solo durante 18 meses, reduje costos un 66-72%.",
         },
-        ops: {
-          title: "Operaciones e Infraestructura",
-          skills: [
-            "Sistemas de Alta Disponibilidad",
-            "Prácticas de Site Reliability",
-            "Entornos Cloud basados en Linux",
-            "Monitoreo e Incident Response",
-            "Optimización de Costos",
-            "Cloudflare, Nginx, S3",
-          ],
+        {
+          area: "Liderazgo de Equipos y Proyectos",
+          proof: "7 desarrolladores, 55+ repositorios, entrega de ciclo completo.",
         },
-        leadership: {
-          title: "Liderazgo y Comunicación",
-          skills: [
-            "Coordinación Cross-funcional",
-            "Alineación de Stakeholders",
-            "Comunicación Ejecutiva",
-            "Documentación Técnica",
-            "Liderazgo de Equipos Remotos",
-            "Bilingüe (Inglés/Español)",
-          ],
+        {
+          area: "Infraestructura y DevOps",
+          proof: "MongoDB, Linux, Nginx, Cloudflare, S3, SSL — autodidacta bajo presión.",
         },
-        additional: {
-          title: "Habilidades Adicionales",
-          skills: [
-            "Resolución Analítica de Problemas",
-            "Mejora de Procesos",
-            "Diseño Gráfico",
-            "Edición de Video",
-            "Diseño Digital y Marketing",
-            "Ciencias de la Computación",
-          ],
+        {
+          area: "Comunidad y Crecimiento",
+          proof: "Fundé Aliento, escalé programas para creadores LATAM, 8+ años en Web3.",
         },
-      },
+        {
+          area: "SEO y Presencia Digital",
+          proof: "Optimización SEO, estrategia de contenido, marketing digital.",
+        },
+        {
+          area: "Comunicación Bilingüe",
+          proof: "Inglés/Español — documentación técnica, alineación de stakeholders, equipos multiculturales.",
+        },
+      ],
     },
     // Services
     services: {
@@ -99,6 +87,8 @@ export const translations = {
         title: "¿Listo para trabajar juntos?",
         description: "Agenda una llamada para discutir tu proyecto y cómo puedo ayudarte a alcanzar tus objetivos.",
         button: "Agendar una Llamada",
+        softCtaPrefix: "¿No estás listo para una llamada? Envíame un mensaje por",
+        softCtaOr: "o",
       },
       items: {
         pm: {
@@ -135,24 +125,28 @@ export const translations = {
           type: "Technical PM / Operations Lead",
           description:
             "Plataforma de video streaming de alta disponibilidad. Logré 20% de mejora en estabilidad, coordiné releases e incident response con equipos globales remotos.",
+          impact: "Mantenido en solitario durante 18 meses. Costos de infraestructura reducidos un 66-72%.",
         },
         aliento: {
           title: "Proyecto Aliento",
           type: "Fundador y Project Lead",
           description:
             "Iniciativa comunitaria de educación y onboarding. Diseñé procesos de onboarding, flujos de trabajo internos y sistemas de incentivos para creadores LATAM.",
+          impact: "Construido desde cero. Onboarding de cientos de creadores en toda LATAM.",
         },
         hivecreators: {
           title: "Hive Creators",
           type: "Community & Program Coordinator",
           description:
             "Programas de adopción de plataforma y empoderamiento de creadores. Enlace entre creadores, equipos de desarrollo y líderes de comunidad.",
+          impact: "Coordiné programas de adopción en todo el ecosistema.",
         },
         mantequilla: {
           title: "Mantequilla Soft",
           type: "Project Manager / Technical Coordinator",
           description:
             "Proyecto open source en Hive. Gestiono proyectos de software traduciendo necesidades de negocio en tareas técnicas accionables para desarrolladores.",
+          impact: "Co-fundada. 7 desarrolladores, 55+ repositorios.",
         },
         feta: {
           title: "Bernardo Feta",
@@ -186,6 +180,8 @@ export const translations = {
     // Footer
     footer: {
       rights: "Todos los derechos reservados.",
+      tagline: "Basado en México 🇲🇽 | Construyendo en público desde 2018",
+      backToTop: "Volver al inicio",
     },
   },
   en: {
@@ -202,82 +198,71 @@ export const translations = {
     // Hero
     hero: {
       greeting: "Hi, I'm",
-      subtitle: "Technical Project Manager - 7+ Years Experience",
+      subtitle:
+        "When the dev team walked out, I kept the platform running for thousands of users — by teaching myself how.",
       description:
-        "Bilingual (English/Spanish) Technical Project Manager with 7+ years of experience leading full-lifecycle delivery and operations for mission-critical, high-availability platforms. Expertise in video streaming, digital payments, and user-generated content systems in fully remote environments.",
+        "Technical Project Manager & Co-Founder. I build, rescue, and scale platforms — from video streaming infrastructure to open-source developer tools. 5+ years turning chaos into systems that work.",
       connectBtn: "Let's Connect",
       projectsBtn: "View Projects",
     },
     // About
     about: {
-      title: "About Me",
-      gallery: {
-        title: "Community & Events",
-      },
+      title: "My Story",
+      now: "Right now: Leading platform operations at Mantequilla-Soft, building open-source tools, and exploring new remote opportunities.",
       interview: {
         title: "Featured Interview - February 2023",
+        context:
+          "In this interview, I share the story of how I went from content creator to running infrastructure for a global video platform.",
       },
-      p1: "Technical Project Manager / Operations Lead at 3Speak. Led delivery and operations for a globally distributed, high-availability video streaming platform. Drove a 20% improvement in platform stability and scalability. Owned release coordination and incident response workflows ensuring minimal downtime.",
-      p2: "Project Manager / Technical Coordinator at Mantequilla Soft. Managing software projects within fast-moving, early-stage product environments. Planning and executing projects from requirements definition through delivery, consistently meeting scope, timeline, and priority goals.",
-      p3: "Founder & Project Lead of Aliento. Founded and led a community-driven education and onboarding initiative. Designed and implemented onboarding processes, internal workflows, and incentive systems.",
-      p4: "Community & Program Coordinator at Hive Creators. Supported programs focused on platform adoption, ecosystem growth, and creator empowerment. Served as liaison between creators, platform development teams, and community leaders.",
+      chapters: {
+        c1: {
+          label: "Started with Curiosity",
+          text: "Got into Web3 in 2018 as a content creator on Steemit (now Hive), covering videogames, music, and technology. Didn't start as an engineer — started as someone who wanted to create and understand how things work.",
+        },
+        c2: {
+          label: "Built a Community from Scratch",
+          text: "Founded Aliento, an education and onboarding initiative for Spanish-speaking creators across Latin America. Designed workflows, incentive systems, and served as a bridge between creators and platform teams. Also worked closely with ecosystem leaders, where I helped expose a coordinated fraud scheme.",
+        },
+        c3: {
+          label: "Kept the Lights On — Alone",
+          text: "When the entire dev team for 3Speak departed, I single-handedly maintained the platform for 18 months. Taught myself MongoDB, Linux server admin, SSL, CDN configuration, Nginx, and Cloudflare. Reduced infrastructure costs by 66-72% while improving platform stability. This is the moment that defined my career.",
+        },
+        c4: {
+          label: "From Solo Rescue to Startup",
+          text: "Co-founded Mantequilla-Soft, an open-source software company. Now leading a team of 7 developers across 55+ repositories, transitioning from the Hive ecosystem to serving external clients.",
+        },
+      },
     },
     // Skills
     skills: {
       title: "Skills & Expertise",
-      subtitle: "7+ years leading high-availability platforms in video streaming, digital payments, and UGC systems",
-      journey: {
-        p1: "I didn't follow a traditional academic path, but I've built my career through hands-on experience, curiosity, and continuous learning. I consider myself a naturally analytical and proactive person--someone who enjoys understanding how things work and finding practical solutions.",
-        p2: "Since I was young, I've been drawn to technology. I often took things apart to understand their mechanisms, and on computers I explored every menu, help section, and tool to learn how to use them better. That curiosity eventually turned into a drive to build, experiment, and improve user experiences.",
-        p3: "I did attend university for a period and took several classes, but I realized I learned best through direct practice. From there, I began creating my own projects, researching, writing, testing ideas, and collaborating with others. Over time, this led me to develop a combination of creative and technical skills that I continue to refine.",
-        p4: "Today, I focus on learning new technologies, especially AI tools and modern development practices, while staying adaptable in a rapidly evolving industry. My goal is to keep improving, contribute to high-quality projects, and approach every challenge with a problem-solving mindset.",
-      },
-      categories: {
-        pm: {
-          title: "Project & Product Management",
-          skills: [
-            "Agile Methodologies",
-            "Scope Management",
-            "Risk & Dependency Management",
-            "Release Coordination",
-            "Prioritization & Execution",
-            "Roadmap Planning",
-          ],
+      subtitle: "Not just skills — concrete proof of what I've done.",
+      groups: [
+        {
+          area: "Platform Rescue & Operations",
+          proof: "Kept 3Speak live solo for 18 months, reduced costs 66-72%.",
         },
-        ops: {
-          title: "Operations & Infrastructure",
-          skills: [
-            "High-Availability Systems",
-            "Site Reliability Practices",
-            "Linux-based Cloud Environments",
-            "Monitoring & Incident Response",
-            "Cost Optimization",
-            "Cloudflare, Nginx, S3",
-          ],
+        {
+          area: "Team & Project Leadership",
+          proof: "7 developers, 55+ repos, full lifecycle delivery.",
         },
-        leadership: {
-          title: "Leadership & Communication",
-          skills: [
-            "Cross-functional Coordination",
-            "Stakeholder Alignment",
-            "Executive Communication",
-            "Technical Documentation",
-            "Remote Team Leadership",
-            "Bilingual (English/Spanish)",
-          ],
+        {
+          area: "Infrastructure & DevOps",
+          proof: "MongoDB, Linux, Nginx, Cloudflare, S3, SSL — self-taught under pressure.",
         },
-        additional: {
-          title: "Additional Skills",
-          skills: [
-            "Analytical Problem-Solving",
-            "Process Improvement",
-            "Graphic Design",
-            "Video Editing",
-            "Digital Design & Marketing",
-            "Computer Science",
-          ],
+        {
+          area: "Community Building & Growth",
+          proof: "Founded Aliento, scaled LATAM creator programs, 8+ years in Web3.",
         },
-      },
+        {
+          area: "SEO & Digital Presence",
+          proof: "SEO optimization, content strategy, digital marketing.",
+        },
+        {
+          area: "Bilingual Communication",
+          proof: "English/Spanish — technical docs, stakeholder alignment, cross-cultural teams.",
+        },
+      ],
     },
     // Services
     services: {
@@ -287,6 +272,8 @@ export const translations = {
         title: "Ready to work together?",
         description: "Schedule a call to discuss your project and how I can help you achieve your goals.",
         button: "Schedule a Call",
+        softCtaPrefix: "Not ready for a call? Send me a message on",
+        softCtaOr: "or",
       },
       items: {
         pm: {
@@ -323,24 +310,28 @@ export const translations = {
           type: "Technical PM / Operations Lead",
           description:
             "High-availability video streaming platform. Drove 20% improvement in stability, coordinated releases and incident response with global remote teams.",
+          impact: "Solo-maintained for 18 months. Reduced infrastructure costs by 66-72%.",
         },
         aliento: {
           title: "Proyecto Aliento",
           type: "Founder & Project Lead",
           description:
             "Community-driven education and onboarding initiative. Designed onboarding processes, internal workflows, and incentive systems for LATAM creators.",
+          impact: "Built from zero. Onboarded hundreds of creators across LATAM.",
         },
         hivecreators: {
           title: "Hive Creators",
           type: "Community & Program Coordinator",
           description:
             "Platform adoption and creator empowerment programs. Liaison between creators, development teams, and community leaders.",
+          impact: "Coordinated adoption programs across the ecosystem.",
         },
         mantequilla: {
           title: "Mantequilla Soft",
           type: "Project Manager / Technical Coordinator",
           description:
             "Open source project on Hive. Managing software projects translating business needs into actionable technical tasks for developers.",
+          impact: "Co-founded. 7 developers, 55+ repositories.",
         },
         feta: {
           title: "Bernardo Feta",
@@ -374,6 +365,10 @@ export const translations = {
     // Footer
     footer: {
       rights: "All rights reserved.",
+      tagline: "Based in Mexico 🇲🇽 | Building in public since 2018",
+      backToTop: "Back to top",
     },
   },
 }
+
+export type Language = keyof typeof translations

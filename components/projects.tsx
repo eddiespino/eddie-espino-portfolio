@@ -14,6 +14,7 @@ export function Projects() {
     {
       title: t.projects.items.speak.title,
       description: t.projects.items.speak.description,
+      impact: t.projects.items.speak.impact,
       type: t.projects.items.speak.type,
       link: "https://beta.3speak.tv",
       secondaryLink: {
@@ -25,6 +26,7 @@ export function Projects() {
     {
       title: t.projects.items.aliento.title,
       description: t.projects.items.aliento.description,
+      impact: t.projects.items.aliento.impact,
       type: t.projects.items.aliento.type,
       link: "https://proyectoaliento.com/",
       tags: ["Web3", "Hive Blockchain", "Education", "Community"],
@@ -32,6 +34,7 @@ export function Projects() {
     {
       title: t.projects.items.hivecreators.title,
       description: t.projects.items.hivecreators.description,
+      impact: t.projects.items.hivecreators.impact,
       type: t.projects.items.hivecreators.type,
       link: "https://hivecreators.com",
       tags: ["Design", "Marketing", "Apps", "Hive Blockchain"],
@@ -39,6 +42,7 @@ export function Projects() {
     {
       title: t.projects.items.mantequilla.title,
       description: t.projects.items.mantequilla.description,
+      impact: t.projects.items.mantequilla.impact,
       type: t.projects.items.mantequilla.type,
       link: "https://www.mantequilla-soft.com/",
       tags: ["Open Source", "Hive Blockchain", "Tools", "Apps"],
@@ -84,6 +88,12 @@ export function Projects() {
 
                 <CardContent className="flex-1 flex flex-col justify-between gap-4">
                   <p className="text-sm text-muted-foreground text-pretty line-clamp-4">{project.description}</p>
+
+                  {project.impact && (
+                    <p className="text-xs font-medium text-primary border-l-2 border-primary pl-3 leading-relaxed">
+                      {project.impact}
+                    </p>
+                  )}
 
                   <div className="space-y-4">
                     <div className="flex flex-wrap gap-1.5">

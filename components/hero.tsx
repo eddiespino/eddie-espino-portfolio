@@ -53,10 +53,6 @@ export function Hero() {
           {t.hero.description}
         </p>
 
-        <div className="inline-block bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mt-2">
-          🇪🇺 EU Citizen - No Visa Required
-        </div>
-
         <div className="flex flex-col gap-4 sm:flex-row sm:gap-4 justify-center md:justify-start">
           <Button size="lg" asChild>
             <a href="/resume">

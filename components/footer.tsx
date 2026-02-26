@@ -32,7 +32,8 @@ export function Footer() {
             ))}
           </nav>
 
-          <p className="text-sm text-muted-foreground">© 2025 Eddie Espino. {t.footer.rights}</p>
+          <p className="text-sm text-muted-foreground">{t.footer.tagline}</p>
+          <p className="text-sm text-muted-foreground">© {new Date().getFullYear()} Eddie Espino. {t.footer.rights}</p>
 
           <Button variant="ghost" size="icon" asChild className="rounded-full">
             <a href="/#home" aria-label={t.footer.backToTop}>

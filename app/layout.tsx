@@ -7,11 +7,11 @@ import { PersonStructuredData } from "@/components/structured-data"
 export const metadata: Metadata = {
   metadataBase: new URL("https://eddiespino.com"),
   title: {
-    default: "Eduardo Espino - Technical Project Manager | Platform Operations | Remote",
+    default: "Eddie Espino — Technical Project Manager | Platform Operations | Remote",
     template: "%s | Eddie Espino",
   },
   description:
-    "Eduardo (Eddie) Espino - Technical Project Manager & Platform Operations Lead with 7+ years experience. Reduced infrastructure costs 72%, executed 5+ zero-downtime migrations. EU Citizen available for remote roles. Expertise in DevOps, release management, and distributed team leadership.",
+    "Technical Project Manager and Co-Founder with 5+ years rescuing, building, and scaling platforms. Expertise in video streaming, DevOps, open-source, and Web3. Available for remote roles.",
   keywords: [
     // Core identity
     "Eduardo Espino",
@@ -71,9 +71,9 @@ export const metadata: Metadata = {
     locale: "es_MX",
     alternateLocale: ["en_US"],
     url: "/",
-    title: "Eddie Espino - Technical Project Manager | 5+ Years Experience",
+    title: "Eddie Espino — Technical Project Manager | Platform Operations | Remote",
     description:
-      "Bilingual Technical Project Manager with 5+ years in video streaming, digital payments and UGC ecosystems. Operations Lead and Release Coordinator.",
+      "Technical Project Manager and Co-Founder with 5+ years rescuing, building, and scaling platforms. Expertise in video streaming, DevOps, open-source, and Web3. Available for remote roles.",
     siteName: "Eddie Espino Portfolio",
     images: [
       {
@@ -86,8 +86,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eddie Espino - Technical Project Manager | 5+ Years",
-    description: "Technical Project Manager with 5+ years in video streaming and high-availability platforms.",
+    title: "Eddie Espino — Technical Project Manager | Platform Operations | Remote",
+    description:
+      "Technical Project Manager and Co-Founder with 5+ years rescuing, building, and scaling platforms. Expertise in video streaming, DevOps, open-source, and Web3. Available for remote roles.",
     creator: "@eddiespino",
     images: ["/images/profile.jpg"],
   },
